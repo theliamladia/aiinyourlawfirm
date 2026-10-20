@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>&ldquo;I left you a voicemail and never heard back&rdquo; (#004) &mdash; AI in Your Law Firm</title>
+<style>
+  /* Freedom Practice house style: navy + teal, sans throughout, generous whitespace. */
+  :root{
+    --paper:#FFFFFF; --alt:#F5F8F9; --navy:#12324F; --ink:#2B3A44; --muted:#657782;
+    --teal:#1795A6; --teal-hi:#12808E; --line:#DFE7EA;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--paper:#0E1A24;--alt:#132430;--navy:#E8F1F5;--ink:#D3DEE5;--muted:#93A6B2;
+          --teal:#3FBED0;--teal-hi:#5FD2E2;--line:#24363F}
+  }
+
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.68 "Helvetica Neue",Montserrat,Inter,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+
+  header{padding:3.4rem 0 2.4rem}
+  .mark{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--teal);
+    font-weight:700;text-decoration:none}
+  .issue{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+    color:var(--muted);margin:1.6rem 0 0}
+  h1{font-size:clamp(2rem,5.6vw,2.95rem);line-height:1.14;letter-spacing:-.016em;
+    color:var(--navy);font-weight:700;margin:.6rem 0 0;text-wrap:balance}
+
+  hr{border:0;border-top:1px solid var(--line);margin:0}
+  article{padding:2.6rem 0 1rem}
+  h2{font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);
+    font-weight:700;margin:2.8rem 0 1.1rem}
+  p{margin:0 0 1.15rem;text-wrap:pretty}
+  strong{font-weight:700;color:var(--navy)}
+  a{color:var(--teal)}
+  .sig{margin-top:2rem}
+  .sig p{margin:0}
+  ol{padding-left:1.4rem;margin:0 0 1.15rem}
+  ol li{margin:0 0 .6rem;padding-left:.3rem}
+  .note{font-size:.85rem;color:var(--muted);font-style:italic;margin-top:1.4rem}
+  .sig .meta{font-size:.9rem;color:var(--muted);margin-top:1rem}
+
+  .end{background:var(--alt);padding:2.6rem 0;margin-top:2.6rem}
+  .end p{margin:0}
+  .cta{display:inline-block;margin-top:1rem;padding:.95rem 1.7rem;font-size:.92rem;
+    font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;
+    color:#fff;background:var(--teal);border-radius:4px;transition:background .15s}
+  .cta:hover{background:var(--teal-hi)}
+  .end .prev{font-size:.9rem;margin:0 0 1.4rem}
+  footer{padding:2.4rem 0 4rem;font-size:.85rem;color:var(--muted);line-height:1.7}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="mark" href="../../">AI in Your Law Firm</a>
+    <p class="issue">Issue #004</p>
+    <h1>&ldquo;I left you a voicemail and never heard back&rdquo;</h1>
+  </header>
+</div>
+
+<hr>
+<div class="wrap"><article>
+  <p>We have all had this meeting.  A client sits down, the trust is on the table, and you
+  are ready to walk through it.  The first thing out of their mouth is, &ldquo;We need to
+  talk about something.&rdquo;</p>
+
+  <p>&ldquo;Okay,&rdquo; you say cautiously.  &ldquo;What&rsquo;s going on?&rdquo;</p>
+
+  <p>They proceed to tell you that they have called several times, that they have left you
+  several messages, and that nobody has gotten back to them.  They are frustrated, and they
+  want to know: if this is how you respond now, what happens when the surviving spouse calls
+  because something has happened?  What happens when their kids call and need you?</p>
+
+  <p>You assure them this is not how your firm normally operates.  Getting back to clients
+  quickly is something you take pride in.</p>
+
+  <p>It is a lousy way to start a meeting.  You apologize, promise to find out what happened,
+  and thank them for telling you.  By the time they leave, everyone is fine.</p>
+
+  <p>I have had this exact conversation too many times, and I was tired of having it every
+  few weeks.  So I went looking for a way to fix it for good.</p>
+
+  <p>Now, when someone leaves a voicemail, this is what happens:</p>
+
+  <ol>
+    <li>Our phone system emails the person the message was left for, with a link to the
+    recording.</li>
+    <li>An automation catches that email, follows the link, and downloads the audio.  No AI
+    is involved.</li>
+    <li>A transcription model running on our own computer turns the audio into text.  This is
+    the only AI step, and it never leaves the building.</li>
+    <li>The transcript posts to that person&rsquo;s own chat in Microsoft Teams, so they can
+    read it in seconds instead of listening to it.</li>
+    <li>When the call is returned or resolved, they give the message a thumbs-up.  If one is
+    still open late in the day, they get a reminder.  If it is still open the next morning, it
+    comes to me.</li>
+  </ol>
+
+  <p>All of this runs every five minutes, all day, without anyone remembering to check.</p>
+
+  <p>It also left us with something I did not expect to value as much as I do: a record.
+  When a client tells me they called, I can see when they called, how many times, who they
+  left a message for, and whether anyone called them back.  Is it perfect?  No.  It still
+  happens, but far less often, and when it does, we know exactly where it broke.</p>
+
+  <h2>Why I built it instead of buying it</h2>
+
+  <p>When I first raised this with our phone provider, they offered an upgrade that would
+  email us a transcript of every voicemail.  That would have given us a transcript sitting in
+  an email, and nothing else: nobody assigned, no reminder, no record of whether anyone called
+  back.  It also came with a price increase of almost 50 percent.</p>
+
+  <p>Nobody can sell you what we built, because it fits our process and nobody else&rsquo;s.
+  Even if I packaged it and took it to market, it would not work in your office, because your
+  phone system, your email and your team chat are not ours.  That is the real power of AI for
+  a firm our size.  You no longer have to change your firm to fit someone&rsquo;s product.  You
+  can build exactly what your office needs, around the way you already work.</p>
+
+  <p>Our setup is a phone provider, Outlook and Microsoft Teams, and I built every piece of
+  this with Claude Code, an AI tool that writes and runs software from plain-English
+  instructions.  Earlier this year we switched phone providers, and the new provider&rsquo;s
+  emails looked different from the old one&rsquo;s.  I told Claude Code what had changed and
+  asked it to adjust everything to fit.  It took about five minutes.</p>
+
+  <h2>If you want to build this yourself</h2>
+
+  <p>Start where I did, with one voicemail.  Call your office after hours, leave a message,
+  and trace exactly what happens to it.  Is an email sent, and to whom?  What is in it: a link
+  to the recording, an attached audio file, a transcript?  Does it show the date and time the
+  message was left, down to the second?  If nothing arrives, call your phone provider and ask
+  them to turn on email notifications.  Then ask where your team talks, in Teams or something
+  else, because that is where the finished message should land.</p>
+
+  <p>Write down every step, the way you did with the task you
+  <a href="../001/">documented a few weeks ago</a>.  That page is what you hand to a tool like
+  Claude Code when you are ready to build: here is what arrives, and here is what I want to
+  happen next.  One bite at a time.</p>
+
+  <h2>The latest in AI</h2>
+
+  <p><strong>Meta released Muse Spark Open</strong>, a free, downloadable AI model it calls
+  the most capable American open model to date, built with Apple to run on two of
+  Apple&rsquo;s top-end Mac Studio desktops.  Why it matters to you: a model this capable now
+  runs on equipment that can sit in your own office, so client information never has to leave
+  the building.  The hardware is not cheap and the setup is not point-and-click, but the
+  option now exists.</p>
+
+  <h2>Next week</h2>
+
+  <p>The inbox.  It is the problem more of you raised than any other, and it is the one I am
+  building now.</p>
+
+  <h2>Want the prompts?</h2>
+
+  <p>I put together the step-by-step prompts that will help you replicate this, from tracing
+  that first voicemail to the reminder that goes out when one is still open.  Reply to the
+  email with the word &ldquo;prompts&rdquo; and I will send them to you.</p>
+
+  <div class="sig">
+    <p>Talk soon.</p>
+    <p style="margin-top:1rem">Mike</p>
+    <p class="meta">Michael B. Hill<br>Sheppard Law Firm &middot; Fort Myers, Florida</p>
+    <p class="note">Taylor, our firm&rsquo;s AI agent, turned my dictation into this
+    draft.</p>
+  </div>
+</article></div>
+
+<div class="end"><div class="wrap">
+  <p class="prev">&larr; Previous: <a href="../003/">Your first automation will not work
+  (#003)</a></p>
+  <p><strong>Not subscribed yet?</strong>  One email a week, Tuesday morning.  Free, and
+  nothing is for sale.</p>
+  <a class="cta" href="../../#signup">Send me the newsletter</a>
+</div></div>
+
+<div class="wrap"><footer>
+  Not legal advice.  Not technology advice.  What we are doing, and what we would do
+  differently.  <a href="../../privacy.html">Privacy policy</a>.
+</footer></div>
