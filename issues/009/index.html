@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>“Welcome! We’re so glad you found us.” (#009) &mdash; AI in Your Law Firm</title>
+<style>
+  /* Freedom Practice house style: navy + teal, sans throughout, generous whitespace. */
+  :root{
+    --paper:#FFFFFF; --alt:#F5F8F9; --navy:#12324F; --ink:#2B3A44; --muted:#657782;
+    --teal:#1795A6; --teal-hi:#12808E; --line:#DFE7EA;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--paper:#0E1A24;--alt:#132430;--navy:#E8F1F5;--ink:#D3DEE5;--muted:#93A6B2;
+          --teal:#3FBED0;--teal-hi:#5FD2E2;--line:#24363F}
+  }
+
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font:17px/1.68 "Helvetica Neue",Montserrat,Inter,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:40rem;margin:0 auto;padding:0 1.5rem}
+
+  header{padding:3.4rem 0 2.4rem}
+  .mark{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--teal);
+    font-weight:700;text-decoration:none}
+  .issue{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
+    color:var(--muted);margin:1.6rem 0 0}
+  h1{font-size:clamp(2rem,5.6vw,2.95rem);line-height:1.14;letter-spacing:-.016em;
+    color:var(--navy);font-weight:700;margin:.6rem 0 0;text-wrap:balance}
+
+  hr{border:0;border-top:1px solid var(--line);margin:0}
+  article{padding:2.6rem 0 1rem}
+  h2{font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);
+    font-weight:700;margin:2.8rem 0 1.1rem}
+  p{margin:0 0 1.15rem;text-wrap:pretty}
+  strong{font-weight:700;color:var(--navy)}
+  a{color:var(--teal)}
+  .sig{margin-top:2rem}
+  .sig p{margin:0}
+  ol{padding-left:1.4rem;margin:0 0 1.15rem}
+  ul{padding-left:1.4rem;margin:0 0 1.15rem}
+  ul li{margin:0 0 .6rem;padding-left:.3rem}
+  ol li{margin:0 0 .6rem;padding-left:.3rem}
+  .sig .note{font-size:.85rem;color:var(--muted);font-style:italic;margin-top:1.4rem}
+  .sig .meta{font-size:.9rem;color:var(--muted);margin-top:1rem}
+
+  .end{background:var(--alt);padding:2.6rem 0;margin-top:2.6rem}
+  .end p{margin:0}
+  .cta{display:inline-block;margin-top:1rem;padding:.95rem 1.7rem;font-size:.92rem;
+    font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;
+    color:#fff;background:var(--teal);border-radius:4px;transition:background .15s}
+  .cta:hover{background:var(--teal-hi)}
+  .end .prev{font-size:.9rem;margin:0 0 1.4rem}
+  footer{padding:2.4rem 0 4rem;font-size:.85rem;color:var(--muted);line-height:1.7}
+</style>
+
+<div class="wrap">
+  <header>
+    <a class="mark" href="../../">AI in Your Law Firm</a>
+    <p class="issue">Issue #009 &middot; November 24, 2026</p>
+    <h1>“Welcome! We’re so glad you found us.”</h1>
+  </header>
+</div>
+
+<hr>
+<div class="wrap"><article>
+  <p>“Welcome! We’re so glad you found us.”</p>
+
+  <p>That was the first line of the email about 300 of our clients received one day, from a firm that in many cases had known them for years.</p>
+
+  <p>We call it the perfect welcome email. It says a little about the firm, what to expect from us each week, and why the emails are worth reading, and it asks the reader to add us to their safe sender list so our messages reach the inbox. For a stranger who downloaded something from our website, it was exactly right. For a client who has sat in our conference room signing documents, it was not even close to right.</p>
+
+  <p>Here is how it happened. We email our prospects every week, and I think every firm should be in touch with its people that often. At some point the obvious thought arrived: if we email prospects, we should be emailing our existing clients too. The plan was simple. Add the clients to the same list. We loaded them into the database and flagged every one of them for the mailing list.</p>
+
+  <h2>The automation did what we told it to do</h2>
+
+  <p>Months earlier, we built an automation for the prospect side of the house. When someone opts in through a funnel, asks for one of our free resources, or posts a question on our website, they go onto the mailing list. The moment they land on it, the welcome email goes out. The rule fits on an index card: new person on the list, send the welcome email.</p>
+
+  <p>Underneath that rule sat an assumption nobody had ever written down. New to the list meant new to us. For months that was true, so the rule worked every time. The day we flagged our clients, the automation saw a pile of email addresses that had joined the list. It did not know they were clients, and it did not hesitate. It did its job, and it kept doing it until I noticed and stopped it.</p>
+
+  <p>The clients were fine. A couple of them got a chuckle out of it, plenty wrote back that it was no problem, and nobody was upset. I was more upset about it than anybody. It is funny now, but it was embarrassing then, because the email was written to introduce us to people who had never heard of us, and we sent it to the people who trust us most. The fix was one flag. Existing clients now carry a flag that tells the automation to skip the welcome email.</p>
+
+  <h2>Automation needs a brain</h2>
+
+  <p>The risk with automation is also the reason to love it. It runs every time, whatever the situation, and it keeps running whether or not anyone is watching. If you have not thought through what could go wrong and what the consequences would be, it goes anyway.</p>
+
+  <p>So every automation needs a brain attached to it. Ideally that is yours, or a colleague’s. It can also be an AI’s, but AI is not perfect at this either. It misses edge cases, the unusual situations the rule was never written for. I think about those constantly: what are the exceptions that break this rule? A bulk change is one of the most common.</p>
+
+  <h2>Your assignment this week</h2>
+
+  <p>Pick one automation that runs in your firm. It can be as small as “new matter opens, send the engagement letter” or “new contact, send a welcome.” Write the rule in one sentence. Then write down three situations where it would run and should not.</p>
+
+  <p>If you want help with the list, describe the automation to an AI in plain English, with no client names or details, and ask: “Here is an automation my firm runs. List ten situations where it would fire when it should not, or fail to fire when it should. Include bulk imports, duplicate records, existing clients and test data.” Treat the answer as a start. It will miss some, which is why you read it with your own judgment.</p>
+
+  <p>Then do this before the next time you add a large group of people to any system: list every automation that fires when a new person appears.</p>
+
+  <h2>The latest in AI</h2>
+
+  <p>Anthropic, the company that makes Claude, priced its stock market debut at $83 a share and raised about $81 billion last week, the largest public offering on record. Why it matters to you: whichever AI tool your firm relies on, its maker now answers to investors, and prices, terms and products change. Find out whether your documents and prompts could move to a different tool in an afternoon. If they could not, that is worth knowing before you have to.</p>
+
+  <p>The State Bar of California has proposed updated guidance on lawyers’ use of AI, and it adds a section on tools that act on their own. The principle it states is that the more autonomy a system has, the more oversight the lawyer owes it. Why it matters to you: that is the welcome email lesson from the regulator’s side. The more a tool does without you, the more it needs a brain watching it, and the lawyer is the brain the rules have in mind.</p>
+
+  <h2>Next week</h2>
+
+  <p>The short list of things our automations are never allowed to do.</p>
+
+  <h2>Tell me yours</h2>
+
+  <p>Reply and tell me about an automation of yours that did something you did not expect. I would like to hear it.</p>
+
+  <p>It is the Tuesday before Thanksgiving. Thank you for opening these every week. Happy Thanksgiving to you and your office.</p>
+
+  <div class="sig">
+    <p>Talk soon.</p>
+    <p style="margin-top:1rem">Mike</p>
+    <p class="meta">Michael B. Hill<br>Sheppard Law Firm &middot; Fort Myers, Florida</p>
+    <p class="note">An AI assistant turned my dictation into this draft, and I edited it.</p>
+  </div>
+</article></div>
+
+<div class="end"><div class="wrap">
+  <p class="prev">&larr; Previous: <a href="../008/">“Did they pay?” (#008)</a></p>
+  <p class="prev">Next: <a href="../010/">“Never.” (#010)</a> &rarr;</p>
+  <p class="prev"><a href="../">All issues</a></p>
+  <p><strong>Not subscribed yet?</strong>  One email a week, Tuesday morning.  Free, and
+  nothing is for sale.</p>
+  <a class="cta" href="../../#signup">Send me the newsletter</a>
+</div></div>
+
+<div class="wrap"><footer>
+  Not legal advice.  Not technology advice.  What we are doing, and what we would do
+  differently.  <a href="../../privacy.html">Privacy policy</a>.
+</footer></div>
